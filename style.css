@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; /* Font lebih modern */
+}
+
+/* Navbar - Dibuat lebih soft & clean */
+.navbar {
+    background: #ffffff; /* Putih bersih */
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03); /* Shadow tipis */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo span {
+    font-size: 22px;
+    font-weight: bold;
+    color: #475569; /* Slate Blue Soft */
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #94A3B8; /* Biru abu-abu soft */
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+/* Animasi underline warna soft blue */
+.nav-menu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background-color: #64748B; 
+    transition: 0.3s ease;
+}
+
+.nav-menu a:hover, .nav-menu a.active {
+    color: #475569;
+}
+
+.nav-menu a:hover::after, .nav-menu a.active::after {
+    width: 100%;
+}
+
+/* Jumbotron - Biru Langit Soft */
+.jumbotron {
+    padding: 100px 40px;
+    text-align: center;
+    background: #F1F5F9; /* Biru sangat muda (pucat) */
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.jumbotron h1 {
+    font-size: 42px;
+    color: #334155; /* Abu-abu biru gelap soft */
+    margin-bottom: 15px;
+}
+
+.jumbotron p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: #64748B;
+}
+
+.btn-jumbo {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #ffffff;
+    color: #64748B;
+    text-decoration: none;
+    border-radius: 50px; /* Lebih rounded */
+    font-weight: 600;
+    border: 1px solid #E2E8F0;
+    transition: 0.3s;
+}
+
+.btn-jumbo:hover {
+    background-color: #64748B;
+    color: #ffffff;
+}
+
+/* Card Intro */
+.product-intro {
+    padding: 60px 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    width: 350px;
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    text-align: center;
+    border: 1px solid #F1F5F9;
+}
+
+.card-content h3 {
+    color: #475569;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* Why Section - Biru Muted */
+.why {
+    padding: 80px 20px;
+    background-color: #F8FAFC; /* Hampir putih */
+    text-align: center;
+}
+
+.why-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+.why h2 {
+    color: #334155;
+    margin-bottom: 40px;
+    font-size: 28px;
+}
+
+/* Grid Cards */
+.why-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+    border: 1px solid #E2E8F0;
+    transition: 0.3s ease;
+}
+
+.why-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.05);
+}
+
+.why-card h3 {
+    color: #475569;
+    margin-bottom: 12px;
+}
+
+.why-card p {
+    color: #94A3B8;
+    line-height: 1.7;
+}
+
+/* Footer */
+.footer {
+    background-color: #ffffff;
+    padding: 60px 20px;
+    text-align: center;
+    border-top: 1px solid #E2E8F0;
+}
+
+.footer p {
+    color: #94A3B8;
+    font-size: 14px;
+}
+
+/* Responsive Mobile */
+@media (max-width: 800px) {
+    .navbar {
+        padding: 15px;
+    }
+    
+    .nav-menu {
+        flex-direction: row; /* Tetap sejajar di mobile agar rapi */
+        gap: 15px;
+        font-size: 13px;
+    }
+
+    .jumbotron h1 {
+        font-size: 30px;
+    }
+    
+    .why-cards {
+        grid-template-columns: 1fr;
+        padding: 0 20px;
+    }
+
+    .footer {
+        padding: 30px 15px;
+    }
+
+}
